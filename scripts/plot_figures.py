@@ -179,6 +179,7 @@ def s100a4_difference_figure(values):
         spine.set_color("black")
         spine.set_linewidth(1.35)
     panel.set_xlabel("Expression difference from matched mock (log₂ RPM)", labelpad=9, fontsize=18)
+    panel.set_ylabel("Donor", labelpad=10, fontsize=18)
     for x, wording in ((.23, "Lower than mock"), (.77, "Higher than mock")):
         panel.text(x, 1.105, wording, ha="center", va="bottom", transform=panel.transAxes,
                    fontsize=16, fontweight="bold")
