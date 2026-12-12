@@ -105,7 +105,10 @@ def style_poster_text(figure):
 
 
 def marker_figure(values, *, poster=False):
-    title = "Gene expression before, during, and after reprogramming"
+    title = (
+        "NANOG and S100A4 Expression Across Reprogramming Stages"
+        if poster else "Gene expression before, during, and after reprogramming"
+    )
     figure, panels = make_panels(title, title_size=36 if poster else 30, poster=poster)
     stages = (("baseline", "untreated"), ("day_10", "reprogramming_arm"), ("recovery", "reprogramming_arm"))
     stage_labels = ("Baseline", "Day 10", "Recovery") if poster else ("Starting", "During", "Recovery")
