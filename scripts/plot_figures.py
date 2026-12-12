@@ -145,7 +145,7 @@ def s100a4_difference_figure(values):
     cream, panel_color = "#F6F1E8", "#FFFDF8"
     figure = Figure(figsize=(12, 6.2), facecolor=cream)
     FigureCanvasAgg(figure)
-    figure.text(.5, .91, "S100A4 relative to matched mock controls", ha="center", va="center",
+    figure.text(.5, .93, "S100A4 relative to matched mock controls", ha="center", va="center",
                 fontsize=30, fontweight="bold")
 
     panel = figure.add_axes((.09, .265, .88, .50), facecolor=panel_color)
