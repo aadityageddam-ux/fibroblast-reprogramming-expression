@@ -8,7 +8,6 @@ from matplotlib.backends.backend_agg import FigureCanvasAgg
 from matplotlib.figure import Figure
 from matplotlib.font_manager import FontProperties
 from matplotlib.lines import Line2D
-from matplotlib.patches import Rectangle
 from matplotlib.text import Text
 from matplotlib.transforms import Bbox
 
@@ -143,11 +142,9 @@ def control_figure(values, *, poster=False):
 
 
 def s100a4_difference_figure(values):
-    navy, cream, panel_color = "#033C5A", "#F6F1E8", "#FFFDF8"
+    cream, panel_color = "#F6F1E8", "#FFFDF8"
     figure = Figure(figsize=(12, 6.2), facecolor=cream)
     FigureCanvasAgg(figure)
-    figure.add_artist(Rectangle((0, 1 - 7 / 620), 1, 7 / 620,
-                                transform=figure.transFigure, facecolor=navy, edgecolor="none"))
     figure.text(.5, .91, "S100A4 relative to matched mock controls", ha="center", va="center",
                 fontsize=30, fontweight="bold")
 
