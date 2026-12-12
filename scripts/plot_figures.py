@@ -124,7 +124,7 @@ def marker_figure(values, *, poster=False):
 
 def control_figure(values, *, poster=False):
     title = (
-        "The NANOG gap narrowed after recovery"
+        "NANOG Expression in Reprogrammed and Mock-Treated Samples"
         if poster else "NANOG expression in reprogrammed and matched control samples"
     )
     figure, panels = make_panels(title, title_size=34 if poster else 27, share_y=True, poster=poster)
